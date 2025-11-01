@@ -20,6 +20,25 @@ This project is built with a modern, robust stack:
 - **Family Management**: Allows users to manage the health records of their family members.
 - **Recent Visits**: A comprehensive history of all medical consultations.
 
+## IVR (Interactive Voice Response): Healthcare for All
+
+> At Aarogyam, we believe that technology should never be a barrier to healthcare. Our IVR feature is a testament to this commitment, ensuring that every citizen can access their medical information, even without a smartphone or internet access.
+
+To bridge the digital divide, Aarogyam incorporates a powerful IVR system that allows users to retrieve their prescription details over a simple phone call. This is particularly beneficial for:
+
+-   **Elderly Citizens**: Who may not be comfortable with mobile apps.
+-   **Rural Communities**: Where internet penetration might be low.
+-   **Visually Impaired Users**: Who can listen to their prescriptions.
+-   **Anyone without a Smartphone**: Ensuring no one is left behind.
+
+### How It Works
+
+1.  **Dial In**: Users call a dedicated, toll-free number.
+2.  **Simple Authentication**: They authenticate themselves using their ABHA ID with the help of on-call instructions.
+3.  **Listen to Prescriptions**: The system clearly reads out the most recent prescription from their unified health record.
+
+This feature is a cornerstone of Aarogyam's mission to provide equitable and accessible healthcare for all.
+
 ## Access Control Features
 
 To ensure data privacy and security, Aarogyam implements the following access control rules:
